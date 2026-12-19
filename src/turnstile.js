@@ -13,7 +13,7 @@ export async function verifyTurnstile(
     const ip =
         request.headers.get(
             "CF-Connecting-IP"
-        );
+        );//A header added by Cloudflare containing the real client IP address that your Worker uses for things like rate limiting, logging, and optionally
 
     const formData = new FormData();
 

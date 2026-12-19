@@ -1,0 +1,60 @@
+
+{
+  "projects": [
+    {
+      "id": "rsinspectra",
+      "title": "rsinspectra",
+      "subtitle": "Home & Property inspections",
+      "description": "Home & Property inspections in Hyderabad",
+      "image": "imgs/rsinspectra.png",
+      "imageAlt": "IslamE website preview",
+      "liveUrl": "https://rsinspectra.com/",
+      "githubUrl": "https://github.com/Abubakarsiddiq9/rs_inspec",
+      "featured": true
+    },
+    {
+      "id": "islame",
+      "title": "IslamE",
+      "subtitle": "Islamic Learning Platform",
+      "description": "An Islamic educational website where users can learn about Islam from various scholars. Currently includes a Mufti Menk lectures section and a Nasheed section.",
+      "image": "imgs/islamE.png",
+      "imageAlt": "IslamE website preview",
+      "liveUrl": "https://islame.pages.dev/",
+      "githubUrl": "https://github.com/Abubakarsiddiq9/islamE",
+      "featured": true
+    },
+    {
+      "id": "calculator",
+      "title": "Calculator",
+      "subtitle": "Real-time Calculator",
+      "description": "A calculator that displays calculations in real time and includes a history feature to view previous calculations.",
+      "image": "imgs/calculator.png",
+      "imageAlt": "Calculator project preview",
+      "liveUrl": "https://calculator-9pg.pages.dev/",
+      "githubUrl": "https://github.com/Abubakarsiddiq9/Calculator",
+      "featured": false
+    },
+    {
+      "id": "clock",
+      "title": "Clock",
+      "subtitle": "Analog and Digital Clock",
+      "description": "A clock application featuring analog and digital clocks, stopwatch, timer, and alarm functionality.",
+      "image": "imgs/Clock.png",
+      "imageAlt": "Clock project preview",
+      "liveUrl": "https://clock-4fs.pages.dev/",
+      "githubUrl": "https://github.com/Abubakarsiddiq9/Clock",
+      "featured": false
+    },
+    {
+      "id": "todo",
+      "title": "Todo",
+      "subtitle": "Daily Task Manager",
+      "description": "A task management application where users can organize daily tasks, mark completed tasks, and delete tasks from previous days.",
+      "image": "imgs/todo.png",
+      "imageAlt": "Todo project preview",
+      "liveUrl": "https://todo-9m6.pages.dev/",
+      "githubUrl": "https://github.com/Abubakarsiddiq9/todo",
+      "featured": false
+    }
+  ]
+}
