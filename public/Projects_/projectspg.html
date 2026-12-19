@@ -122,88 +122,29 @@
         </div>
     </div>
 
-     <div class="featuredpr">
-        <p style="font-size: 30px;margin-bottom: 50px;margin-top: 20px;">Featured Project</p>
-        <div class="feature_card">
-            <img src="imgs/islamE.png" alt="">
-            <div class="feature_content">
-                <p class="pj_name">IslamE</p>
-                <p style="font-size: 25px;font-weight: 700;">Islamic Learning Platform</p>
-                <p>
-                    This is an Islamic educational website where users can learn about Islam from various scholars around the world. Currently, I have developed a Mufti Menk section where users can watch his lectures, and a Nasheed section where they can listen to different nasheeds.
-                </p>
-                <div class="card_buttons" style="margin-top: 10px;">
-                    <a class="card_button" href="https://islame.pages.dev/" target="_blank">
-                        View Project
-                    </a>
-
-                    <a class="card_button" href="https://github.com/Abubakarsiddiq9/islamE" target="_blank">
-                        GitHub Repo
-                    </a>
-                </div>
-
-            </div>      
-        </div>
-     </div>
     
-     <!-- Project Cardsss -->
-    <p style="margin-top: 100px; font-size: 30px;"> Projects</p>
-
-    <div class="project_cards">
-        <div class="c1" id="c1">
-            <img style="width: 240px;" src="imgs/calculator.png" alt="calculator">
-            <div style="padding: 20px;" class="c1d">
-                <p class="pj_name">Calculator</p>
-                <p style="margin-bottom: 20px;">
-                    This calculator displays calculations in real time and includes a history feature that lets users view previous calculations.
-                </p>
-                <div class="card_buttons">
-                    <a class="card_button" href="https://calculator-9pg.pages.dev/" target="_blank">
-                        View Project
-                    </a>
-
-                    <a class="card_button" href="https://github.com/Abubakarsiddiq9/Calculator" target="_blank">
-                        GitHub Repo
-                    </a>
-                </div>
-            </div>
+    <!-- Featured Project -->
+    <section class="featuredpr">
+        <p style="font-size: 30px; margin-bottom: 50px; margin-top: 20px;">
+            Featured Projects
+        </p>
+    
+        <div id="featuredProjectContainer">
+            <!-- Generated dynamically by projects.js -->
         </div>
-        <div class="c1" id="c2">
-            <img style="width: 240px;" src="imgs/Clock.png" alt="Clock">
-            <div style="padding: 20px;" class="c1d">
-                <p class="pj_name">Clock</p>
-                <p style="margin-bottom: 20px;">
-                    This project includes both an analog clock and a digital clock. It has 3 main features of a clock app.Stopwatch,Timer,Set alarm.</p>
-                <div class="card_buttons">
-                    <a class="card_button" href="https://clock-4fs.pages.dev/" target="_blank">
-                        View Project
-                    </a>
+    </section>
+    
+    
+    
+    <!-- All Projects -->
+    <p style="margin-top: 100px; font-size: 30px;">
+        Projects
+    </p>
 
-                    <a class="card_button" href="https://github.com/Abubakarsiddiq9/Clock" target="_blank">
-                        GitHub Repo
-                    </a>
-                </div>
-            </div>
-        </div>
-        <div class="c1" id="c3">
-            <img style="width: 240px;" src="imgs/todo.png" alt="Clock">
-            <div style="padding: 20px;" class="c1d">
-                <p class="pj_name">Todo</p>
-                <p style="margin-bottom: 20px;">
-                        This Project Keep your tasks of any particular day, you can check off any task that you’ve finished and can delete the tasks from previous days.
-                </p>
-                <div class="card_buttons">
-                    <a class="card_button" href="https://todo-9m6.pages.dev/" target="_blank">
-                        View Project
-                    </a>
-
-                    <a class="card_button" href="https://github.com/Abubakarsiddiq9/todo" target="_blank">
-                        GitHub Repo
-                    </a>
-                </div>
-            </div>
-        </div>
+    <div class="project_cards" id="projectsContainer">
+        <!-- Generated dynamically by projects.js -->
     </div>
+
 
     
 
@@ -211,6 +152,7 @@
 
 
     <script src="../prscript.js"></script>
-    <script src="githubRepos.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/githubRepos.js"></script>
 </body>
 </html>
